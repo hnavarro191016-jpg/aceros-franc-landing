@@ -309,9 +309,9 @@ export default function Home() {
           <div>
             <h4>Contacto</h4>
             <ul className="footer-links" style={{ color: 'var(--color-text-light)' }}>
-              <li style={{ marginBottom: '10px', lineHeight: '1.5' }}>Lázaro Cárdenas 2224 Piso 4<br/>Col. Zona Loma Larga Oriente<br/>San Pedro Garza García, N.L.</li>
-              <li style={{ marginBottom: '10px' }}>Tel: (81) 1234-5678</li>
-              <li>Email: ventas@acerosfranc.com</li>
+              <li style={{ marginBottom: '10px', lineHeight: '1.5' }}>Lázaro Cárdenas 2224 Piso 4<br/>Col. Zona Loma Larga Oriente<br/>San Pedro Garza García, N.L.<br/>C.P. 66266</li>
+              <li style={{ marginBottom: '10px' }}>Tel: (81) 2197-8206</li>
+              <li>Email: materialesyacerosfranc@gmail.com</li>
             </ul>
           </div>
         </div>
